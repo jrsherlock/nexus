@@ -1,0 +1,5 @@
+{
+  "name": "Nexus - AI Operations Center",
+  "description": "A comprehensive AI agent assistant for managing communications, marketing, and scheduling using Google Gemini 2.5 and Imagen 3.",
+  "requestFramePermissions": []
+}
